@@ -2,4 +2,6 @@ venv/
 __pycache__/
 *.pyc
 .DS_Store
-asl_model.pkl
+assets/asl_model.pkl
+data/ASL_data.csv
+assets/hand_landmarker.task
